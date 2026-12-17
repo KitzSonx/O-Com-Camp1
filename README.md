@@ -1,55 +1,22 @@
-# 📚 สรุปเนื้อหาและโค้ด สอวน. คอมพิวเตอร์ ค่าย 1 (Ocom Camp 1)
+# 📚 POSN Computer Olympiad Camp 1
 
-Personal notes from Thailand’s POSN Computer Olympiad Camp 1. The guide covers mathematical reasoning, C/C++ fundamentals, control flow, arrays, and introductory problem solving. The main notes below are in Thai.
+Personal study notes from Thailand's POSN Computer Olympiad Camp 1. The first camp builds a foundation in mathematical reasoning and C/C++ programming.
 
-คลังสรุปเนื้อหา, แบบฝึกหัด, และโค้ดพื้นฐาน จากการเข้าค่าย สอวน. คอมพิวเตอร์ ค่าย 1
+## Math and logic
 
-ค่าย 1 ถือเป็น "ก้าวแรก" ที่สำคัญที่สุด เปรียบเหมือนการ "สร้างเครื่องมือ" และ "เรียนรู้ภาษา" ก่อนที่จะออกไปสู้ในสนามจริง (ค่าย 2) เนื้อหาจะปูพื้นฐานสำคัญ 2 ส่วนหลัก คือ:
+- **Logic and sets:** Logical operators, implications, and set operations.
+- **Number theory and representation:** Divisibility, greatest common divisors, least common multiples, and binary and hexadecimal notation.
+- **Functions and relations:** Relations, functions, sequences, and recurrences.
+- **Combinatorics:** Probability, permutations, and combinations.
+- **Analytic geometry and matrices:** Coordinate geometry and basic matrix operations.
 
-1.  **📐 คณิตศาสตร์สำหรับคอมพิวเตอร์:** ทฤษฎีและตรรกะที่คอมพิวเตอร์ใช้ในการคิด
-2.  **💻 พื้นฐานการเขียนโปรแกรม:** เรียนรู้ภาษา C++ ที่ใช้สื่อสารกับคอมพิวเตอร์และวิธีจัดการข้อมูลเบื้องต้น
+## Computer programming
 
----
+- **Fundamentals:** C/C++ syntax, algorithm design, branching, loops, and nested loops.
+- **Data management:** Arrays, strings, functions, structs, introductory pointers, and simple sorting algorithms such as bubble sort and selection sort.
 
-## Practice example
+## Practice
 
-Try a warm-up exercise after the section on loops and arrays. Read a list of integers, count the even values, and test the case where the list is empty.
+Read a list of integers and count the even values. Test the program with an empty list, all odd values, and negative values. Then trace a loop by hand to see how the counter changes.
 
-## 📚 สารบัญเนื้อหา (Topics Overview)
-
-### Part 1: Math & Logic
-
-ส่วนนี้เป็นวิธีคิดเชิงตรรกะที่จำเป็นต้องมีก่อนเริ่มเขียนโค้ด
-
-* **Logic & Sets:** ตรรกศาสตร์ (AND, OR, NOT, IF...THEN) และ เซต
-* **Number Theory & Data Rep:** ทฤษฎีจำนวน (หารลงตัว, ห.ร.ม., ค.ร.น.) และ ระบบเลขฐาน (Binary, Hex)
-* **Functions & Relations:** ความสัมพันธ์และฟังก์ชัน, ลำดับ, และความสัมพันธ์เวียนเกิด (พื้นฐานของ DP)
-* **Combinatorics (การนับ):** ความน่าจะเป็น, การเรียงสับเปลี่ยน (Permutation), การจัดหมู่ (Combination)
-* **Analysis:** เรขาคณิตวิเคราะห์ และ เมทริกซ์
-
-### Part 2: Computer Programming
-
-ส่วนนี้คือการนำตรรกะมาเปลี่ยนเป็นโค้ดที่ทำงานได้จริง
-
-#### Computer I (Basic Syntax)
-* **Algorithm & Basic C:** พื้นฐานการคิดเป็นอัลกอริทึม และโครงสร้างภาษา C/C++
-* **Conditional (If-Else):** การเขียนโปรแกรมแบบมีเงื่อนไข (if, else-if, else)
-* **Loops (For/While):** การเขียนโปรแกรมแบบวนซ้ำ (for, while, nested-loop)
-
-#### Computer II (Data Management)
-* **Array:** แถวลำดับ (ตัวแปรที่เก็บข้อมูลได้หลายตัว) อันนี้เป็นโครงสร้างข้อมูลที่สำคัญที่สุดในค่าย 1
-* **String Manipulation:** การจัดการข้อมูลสตริง (ตัวอักษร)
-* **Functions:** การสร้างฟังก์ชันเพื่อแบ่งโค้ดให้ทำงานเป็นส่วนๆ
-* **Structs:** การสร้างโครงสร้างข้อมูลแบบใหม่ (เช่น เก็บข้อมูลนักเรียน)
-* **Pointers:** (อาจจะได้เรียนพื้นฐาน) ตัวชี้ไปยังหน่วยความจำ
-* **Sorting:** การจัดเรียงลำดับข้อมูลเบื้องต้น (เช่น Bubble Sort, Selection Sort)
-
----
-
-## 💡 คำแนะนำในการเตรียมตัว (How to Prepare)
-
-* **อย่าทิ้งคณิตศาสตร์:** หลายคนเน้นแต่เขียนโค้ด แต่สุดท้าย จะติดที่การคิดตรรกะไม่ออก โดยเฉพาะเรื่อง "การนับ" กับ "ทฤษฎีจำนวน"
-* **เขียน Loop ให้เซียน:** ต้องเขียน `for` loop, `if-else` ได้แบบไม่ต้องคิด เป้าหมายคือการนำมันไปประยุกต์ใช้ ไม่ใช่มานั่งนึกไวยากรณ์ (Syntax)
-* **Array ใช้มากสุด:** 90% ของโจทย์ค่าย 1 สามารถแก้ได้ด้วยการวน Loop (for/while) และ Array (1 มิติ หรือ 2 มิติ) อยากให้ใช้มันให้คล่องที่สุด
-* **หัดดีบัก (Debug) ด้วยกระดาษ:** ฝึกไล่โค้ดในกระดาษทีละบรรทัด เพราะจะได้ทักษะการแก้ปัญหา
-* **หัดทำโจทย์บ่อยๆ:** ถ้าเรามัวแต่ดูเนื้อหาแต่ไม่ทำโจทย์ เราก็ไม่ได้อะไรจากมัน
+Practice logic and counting alongside implementation. Get comfortable with loops and one- and two-dimensional arrays, and solve problems regularly to apply what you learn.
