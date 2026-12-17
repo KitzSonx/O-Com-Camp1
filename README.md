@@ -1,5 +1,7 @@
 # 📚 สรุปเนื้อหาและโค้ด สอวน. คอมพิวเตอร์ ค่าย 1 (Ocom Camp 1)
 
+Personal notes from Thailand’s POSN Computer Olympiad Camp 1. The guide covers mathematical reasoning, C/C++ fundamentals, control flow, arrays, and introductory problem solving. The main notes below are in Thai.
+
 คลังสรุปเนื้อหา, แบบฝึกหัด, และโค้ดพื้นฐาน จากการเข้าค่าย สอวน. คอมพิวเตอร์ ค่าย 1
 
 ค่าย 1 ถือเป็น "ก้าวแรก" ที่สำคัญที่สุด เปรียบเหมือนการ "สร้างเครื่องมือ" และ "เรียนรู้ภาษา" ก่อนที่จะออกไปสู้ในสนามจริง (ค่าย 2) เนื้อหาจะปูพื้นฐานสำคัญ 2 ส่วนหลัก คือ:
