@@ -11,6 +11,10 @@ Personal notes from Thailand’s POSN Computer Olympiad Camp 1. The guide covers
 
 ---
 
+## Practice example
+
+Try a warm-up exercise after the section on loops and arrays. Read a list of integers, count the even values, and test the case where the list is empty.
+
 ## 📚 สารบัญเนื้อหา (Topics Overview)
 
 ### Part 1: Math & Logic
